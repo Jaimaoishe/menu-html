@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+} 
+a{
+    text-decoration: none;
+}
+ul,
+ol{
+    list-style-type: none;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+.headerpart{
+    padding: 18px 0;
+    background-color: rgb(214, 164, 164);
+    
+    
+
+}
+.headerpart ul{
+    display: flex;
+    justify-content: center;
+    column-gap: 50px;
+}
+.headerpart ul li a{
+    color: rgb(32, 30, 30);
+    font-size: 30px;
+    text-transform: uppercase;
+    transition: 0.2s;
+    font-style: initial;
+    letter-spacing: 5px;
+    font-weight: 900px;
+}
+.headerpart ul li a:hover{
+    color: rgb(71, 83, 255);
+}
